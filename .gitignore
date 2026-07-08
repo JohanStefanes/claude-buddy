@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / local tooling
+.idea/
+.claude/
+
+# Runtime state
+/tmp/claude_buddy_state.json
